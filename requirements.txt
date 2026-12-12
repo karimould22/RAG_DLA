@@ -1,0 +1,9 @@
+# Versions utilisées sur le cluster (Python 3.10, CUDA 12.x)
+torch>=2.4
+transformers>=4.45
+faiss-cpu  # ou faiss-gpu
+numpy
+pyarrow
+datasets
+tokenizers
+# BM25 (Table 6) : Java 21 + fatjar Anserini 0.36.1, voir README
