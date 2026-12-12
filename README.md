@@ -5,7 +5,7 @@ Reproduction de Lewis et al. (NeurIPS 2020) : modèles **RAG-Sequence** et **RAG
 (NQ, TriviaQA, WebQuestions, CuratedTrec, MS-MARCO, Jeopardy, FEVER-3, FEVER-2), avec les
 ablations de la Table 6 (retriever figé, BM25).
 
-Projet de Master 2 — équipe : *à compléter*.
+Projet de Master 2 — équipe : OULD HOCINE Karim - Mohamed Amir YAHIAOUI - Haithem SERIDI.
 
 ## Structure du dépôt
 
