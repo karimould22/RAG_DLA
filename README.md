@@ -1,11 +1,11 @@
-# Reproduction de RAG — *Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks*
+# Reproduction du papier RAG — *Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks*
 
 Reproduction de Lewis et al. (NeurIPS 2020) : modèles **RAG-Sequence** et **RAG-Token**
 (retriever DPR + index FAISS de Wikipédia + générateur BART-large), sur les 8 tâches du papier
 (NQ, TriviaQA, WebQuestions, CuratedTrec, MS-MARCO, Jeopardy, FEVER-3, FEVER-2), avec les
 ablations de la Table 6 (retriever figé, BM25).
 
-Projet de Master 2 — équipe : *à compléter*.
+Projet du module Deep learning avancé — équipe : **OULD HOCINE Karim - YAHIAOUI Mohamed Amir - SERIDI Haithem**.
 
 ## Structure du dépôt
 
