@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Données, index, modèles et résultats (trop volumineux / régénérables)
+data/
+data_raw/
+runs/
+*.faiss
+*.npz
+*.pt
+*.bin
+*.safetensors
+*.parquet
+*.log
+*.zip
+bm25/
