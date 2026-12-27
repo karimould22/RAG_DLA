@@ -1,0 +1,1326 @@
+[
+ {
+  "position": "president of the united states",
+  "question": "who is the president of the united states",
+  "2016": {
+   "name": "Barack Obama",
+   "aliases": [
+    "obama"
+   ]
+  },
+  "2018": {
+   "name": "Donald Trump",
+   "aliases": [
+    "trump"
+   ]
+  }
+ },
+ {
+  "position": "vice president of the united states",
+  "question": "who is the vice president of the united states",
+  "2016": {
+   "name": "Joe Biden",
+   "aliases": [
+    "biden"
+   ]
+  },
+  "2018": {
+   "name": "Mike Pence",
+   "aliases": [
+    "pence"
+   ]
+  }
+ },
+ {
+  "position": "president of france",
+  "question": "who is the president of france",
+  "2016": {
+   "name": "François Hollande",
+   "aliases": [
+    "hollande"
+   ]
+  },
+  "2018": {
+   "name": "Emmanuel Macron",
+   "aliases": [
+    "macron"
+   ]
+  }
+ },
+ {
+  "position": "prime minister of france",
+  "question": "who is the prime minister of france",
+  "2016": {
+   "name": "Bernard Cazeneuve",
+   "aliases": [
+    "cazeneuve"
+   ]
+  },
+  "2018": {
+   "name": "Édouard Philippe",
+   "aliases": [
+    "edouard philippe"
+   ]
+  }
+ },
+ {
+  "position": "prime minister of italy",
+  "question": "who is the prime minister of italy",
+  "2016": {
+   "name": "Paolo Gentiloni",
+   "aliases": [
+    "gentiloni"
+   ]
+  },
+  "2018": {
+   "name": "Giuseppe Conte",
+   "aliases": [
+    "conte"
+   ]
+  }
+ },
+ {
+  "position": "prime minister of spain",
+  "question": "who is the prime minister of spain",
+  "2016": {
+   "name": "Mariano Rajoy",
+   "aliases": [
+    "rajoy"
+   ]
+  },
+  "2018": {
+   "name": "Pedro Sánchez",
+   "aliases": [
+    "sanchez"
+   ]
+  }
+ },
+ {
+  "position": "prime minister of australia",
+  "question": "who is the prime minister of australia",
+  "2016": {
+   "name": "Malcolm Turnbull",
+   "aliases": [
+    "turnbull"
+   ]
+  },
+  "2018": {
+   "name": "Scott Morrison",
+   "aliases": [
+    "morrison"
+   ]
+  }
+ },
+ {
+  "position": "prime minister of new zealand",
+  "question": "who is the prime minister of new zealand",
+  "2016": {
+   "name": "Bill English",
+   "aliases": [
+    "bill english"
+   ]
+  },
+  "2018": {
+   "name": "Jacinda Ardern",
+   "aliases": [
+    "ardern"
+   ]
+  }
+ },
+ {
+  "position": "chancellor of austria",
+  "question": "who is the chancellor of austria",
+  "2016": {
+   "name": "Christian Kern",
+   "aliases": [
+    "kern"
+   ]
+  },
+  "2018": {
+   "name": "Sebastian Kurz",
+   "aliases": [
+    "kurz"
+   ]
+  }
+ },
+ {
+  "position": "president of germany",
+  "question": "who is the president of germany",
+  "2016": {
+   "name": "Joachim Gauck",
+   "aliases": [
+    "gauck"
+   ]
+  },
+  "2018": {
+   "name": "Frank-Walter Steinmeier",
+   "aliases": [
+    "steinmeier"
+   ]
+  }
+ },
+ {
+  "position": "prime minister of ireland",
+  "question": "who is the prime minister of ireland",
+  "2016": {
+   "name": "Enda Kenny",
+   "aliases": [
+    "kenny"
+   ]
+  },
+  "2018": {
+   "name": "Leo Varadkar",
+   "aliases": [
+    "varadkar"
+   ]
+  }
+ },
+ {
+  "position": "prime minister of iceland",
+  "question": "who is the prime minister of iceland",
+  "2016": {
+   "name": "Sigurður Ingi Jóhannsson",
+   "aliases": [
+    "sigurdur ingi",
+    "johannsson"
+   ]
+  },
+  "2018": {
+   "name": "Katrín Jakobsdóttir",
+   "aliases": [
+    "jakobsdottir"
+   ]
+  }
+ },
+ {
+  "position": "prime minister of the czech republic",
+  "question": "who is the prime minister of the czech republic",
+  "2016": {
+   "name": "Bohuslav Sobotka",
+   "aliases": [
+    "sobotka"
+   ]
+  },
+  "2018": {
+   "name": "Andrej Babiš",
+   "aliases": [
+    "babis"
+   ]
+  }
+ },
+ {
+  "position": "prime minister of slovakia",
+  "question": "who is the prime minister of slovakia",
+  "2016": {
+   "name": "Robert Fico",
+   "aliases": [
+    "fico"
+   ]
+  },
+  "2018": {
+   "name": "Peter Pellegrini",
+   "aliases": [
+    "pellegrini"
+   ]
+  }
+ },
+ {
+  "position": "prime minister of slovenia",
+  "question": "who is the prime minister of slovenia",
+  "2016": {
+   "name": "Miro Cerar",
+   "aliases": [
+    "cerar"
+   ]
+  },
+  "2018": {
+   "name": "Marjan Šarec",
+   "aliases": [
+    "sarec"
+   ]
+  }
+ },
+ {
+  "position": "prime minister of poland",
+  "question": "who is the prime minister of poland",
+  "2016": {
+   "name": "Beata Szydło",
+   "aliases": [
+    "szydlo"
+   ]
+  },
+  "2018": {
+   "name": "Mateusz Morawiecki",
+   "aliases": [
+    "morawiecki"
+   ]
+  }
+ },
+ {
+  "position": "prime minister of romania",
+  "question": "who is the prime minister of romania",
+  "2016": {
+   "name": "Dacian Cioloș",
+   "aliases": [
+    "ciolos"
+   ]
+  },
+  "2018": {
+   "name": "Viorica Dăncilă",
+   "aliases": [
+    "dancila"
+   ]
+  }
+ },
+ {
+  "position": "president of bulgaria",
+  "question": "who is the president of bulgaria",
+  "2016": {
+   "name": "Rosen Plevneliev",
+   "aliases": [
+    "plevneliev"
+   ]
+  },
+  "2018": {
+   "name": "Rumen Radev",
+   "aliases": [
+    "radev"
+   ]
+  }
+ },
+ {
+  "position": "prime minister of serbia",
+  "question": "who is the prime minister of serbia",
+  "2016": {
+   "name": "Aleksandar Vučić",
+   "aliases": [
+    "vucic"
+   ]
+  },
+  "2018": {
+   "name": "Ana Brnabić",
+   "aliases": [
+    "brnabic"
+   ]
+  }
+ },
+ {
+  "position": "president of serbia",
+  "question": "who is the president of serbia",
+  "2016": {
+   "name": "Tomislav Nikolić",
+   "aliases": [
+    "nikolic"
+   ]
+  },
+  "2018": {
+   "name": "Aleksandar Vučić",
+   "aliases": [
+    "vucic"
+   ]
+  }
+ },
+ {
+  "position": "prime minister of macedonia",
+  "question": "who is the prime minister of macedonia",
+  "2016": {
+   "name": "Emil Dimitriev",
+   "aliases": [
+    "dimitriev"
+   ]
+  },
+  "2018": {
+   "name": "Zoran Zaev",
+   "aliases": [
+    "zaev"
+   ]
+  }
+ },
+ {
+  "position": "president of armenia",
+  "question": "who is the president of armenia",
+  "2016": {
+   "name": "Serzh Sargsyan",
+   "aliases": [
+    "serzh"
+   ]
+  },
+  "2018": {
+   "name": "Armen Sarkissian",
+   "aliases": [
+    "armen sarkissian",
+    "armen sargsyan"
+   ]
+  }
+ },
+ {
+  "position": "prime minister of armenia",
+  "question": "who is the prime minister of armenia",
+  "2016": {
+   "name": "Karen Karapetyan",
+   "aliases": [
+    "karapetyan"
+   ]
+  },
+  "2018": {
+   "name": "Nikol Pashinyan",
+   "aliases": [
+    "pashinyan"
+   ]
+  }
+ },
+ {
+  "position": "president of georgia",
+  "question": "who is the president of georgia",
+  "2016": {
+   "name": "Giorgi Margvelashvili",
+   "aliases": [
+    "margvelashvili"
+   ]
+  },
+  "2018": {
+   "name": "Salome Zourabichvili",
+   "aliases": [
+    "zourabichvili",
+    "zurabishvili"
+   ]
+  }
+ },
+ {
+  "position": "prime minister of georgia",
+  "question": "who is the prime minister of georgia",
+  "2016": {
+   "name": "Giorgi Kvirikashvili",
+   "aliases": [
+    "kvirikashvili"
+   ]
+  },
+  "2018": {
+   "name": "Mamuka Bakhtadze",
+   "aliases": [
+    "bakhtadze"
+   ]
+  }
+ },
+ {
+  "position": "prime minister of azerbaijan",
+  "question": "who is the prime minister of azerbaijan",
+  "2016": {
+   "name": "Artur Rasizade",
+   "aliases": [
+    "rasizade"
+   ]
+  },
+  "2018": {
+   "name": "Novruz Mammadov",
+   "aliases": [
+    "novruz"
+   ]
+  }
+ },
+ {
+  "position": "prime minister of belarus",
+  "question": "who is the prime minister of belarus",
+  "2016": {
+   "name": "Andrei Kobyakov",
+   "aliases": [
+    "kobyakov"
+   ]
+  },
+  "2018": {
+   "name": "Sergei Rumas",
+   "aliases": [
+    "rumas"
+   ]
+  }
+ },
+ {
+  "position": "president of kyrgyzstan",
+  "question": "who is the president of kyrgyzstan",
+  "2016": {
+   "name": "Almazbek Atambayev",
+   "aliases": [
+    "atambayev"
+   ]
+  },
+  "2018": {
+   "name": "Sooronbay Jeenbekov",
+   "aliases": [
+    "jeenbekov"
+   ]
+  }
+ },
+ {
+  "position": "prime minister of kyrgyzstan",
+  "question": "who is the prime minister of kyrgyzstan",
+  "2016": {
+   "name": "Sooronbay Jeenbekov",
+   "aliases": [
+    "jeenbekov"
+   ]
+  },
+  "2018": {
+   "name": "Mukhammedkalyi Abylgaziev",
+   "aliases": [
+    "abylgaziev"
+   ]
+  }
+ },
+ {
+  "position": "president of mongolia",
+  "question": "who is the president of mongolia",
+  "2016": {
+   "name": "Tsakhiagiin Elbegdorj",
+   "aliases": [
+    "elbegdorj"
+   ]
+  },
+  "2018": {
+   "name": "Khaltmaagiin Battulga",
+   "aliases": [
+    "battulga"
+   ]
+  }
+ },
+ {
+  "position": "prime minister of mongolia",
+  "question": "who is the prime minister of mongolia",
+  "2016": {
+   "name": "Jargaltulgyn Erdenebat",
+   "aliases": [
+    "erdenebat"
+   ]
+  },
+  "2018": {
+   "name": "Ukhnaagiin Khürelsükh",
+   "aliases": [
+    "khurelsukh"
+   ]
+  }
+ },
+ {
+  "position": "president of india",
+  "question": "who is the president of india",
+  "2016": {
+   "name": "Pranab Mukherjee",
+   "aliases": [
+    "mukherjee"
+   ]
+  },
+  "2018": {
+   "name": "Ram Nath Kovind",
+   "aliases": [
+    "kovind"
+   ]
+  }
+ },
+ {
+  "position": "prime minister of pakistan",
+  "question": "who is the prime minister of pakistan",
+  "2016": {
+   "name": "Nawaz Sharif",
+   "aliases": [
+    "nawaz sharif"
+   ]
+  },
+  "2018": {
+   "name": "Imran Khan",
+   "aliases": [
+    "imran khan"
+   ]
+  }
+ },
+ {
+  "position": "president of pakistan",
+  "question": "who is the president of pakistan",
+  "2016": {
+   "name": "Mamnoon Hussain",
+   "aliases": [
+    "mamnoon"
+   ]
+  },
+  "2018": {
+   "name": "Arif Alvi",
+   "aliases": [
+    "alvi"
+   ]
+  }
+ },
+ {
+  "position": "prime minister of nepal",
+  "question": "who is the prime minister of nepal",
+  "2016": {
+   "name": "Pushpa Kamal Dahal",
+   "aliases": [
+    "dahal",
+    "prachanda"
+   ]
+  },
+  "2018": {
+   "name": "KP Sharma Oli",
+   "aliases": [
+    "sharma oli",
+    "kp oli",
+    "k p oli"
+   ]
+  }
+ },
+ {
+  "position": "prime minister of bhutan",
+  "question": "who is the prime minister of bhutan",
+  "2016": {
+   "name": "Tshering Tobgay",
+   "aliases": [
+    "tobgay"
+   ]
+  },
+  "2018": {
+   "name": "Lotay Tshering",
+   "aliases": [
+    "lotay"
+   ]
+  }
+ },
+ {
+  "position": "president of the maldives",
+  "question": "who is the president of the maldives",
+  "2016": {
+   "name": "Abdulla Yameen",
+   "aliases": [
+    "yameen"
+   ]
+  },
+  "2018": {
+   "name": "Ibrahim Mohamed Solih",
+   "aliases": [
+    "solih"
+   ]
+  }
+ },
+ {
+  "position": "prime minister of malaysia",
+  "question": "who is the prime minister of malaysia",
+  "2016": {
+   "name": "Najib Razak",
+   "aliases": [
+    "najib"
+   ]
+  },
+  "2018": {
+   "name": "Mahathir Mohamad",
+   "aliases": [
+    "mahathir"
+   ]
+  }
+ },
+ {
+  "position": "president of singapore",
+  "question": "who is the president of singapore",
+  "2016": {
+   "name": "Tony Tan",
+   "aliases": [
+    "tony tan"
+   ]
+  },
+  "2018": {
+   "name": "Halimah Yacob",
+   "aliases": [
+    "halimah"
+   ]
+  }
+ },
+ {
+  "position": "president of vietnam",
+  "question": "who is the president of vietnam",
+  "2016": {
+   "name": "Trần Đại Quang",
+   "aliases": [
+    "tran dai quang"
+   ]
+  },
+  "2018": {
+   "name": "Nguyễn Phú Trọng",
+   "aliases": [
+    "nguyen phu trong"
+   ]
+  }
+ },
+ {
+  "position": "president of myanmar",
+  "question": "who is the president of myanmar",
+  "2016": {
+   "name": "Htin Kyaw",
+   "aliases": [
+    "htin kyaw"
+   ]
+  },
+  "2018": {
+   "name": "Win Myint",
+   "aliases": [
+    "win myint"
+   ]
+  }
+ },
+ {
+  "position": "prime minister of south korea",
+  "question": "who is the prime minister of south korea",
+  "2016": {
+   "name": "Hwang Kyo-ahn",
+   "aliases": [
+    "hwang kyo"
+   ]
+  },
+  "2018": {
+   "name": "Lee Nak-yon",
+   "aliases": [
+    "lee nak"
+   ]
+  }
+ },
+ {
+  "position": "chief executive of hong kong",
+  "question": "who is the chief executive of hong kong",
+  "2016": {
+   "name": "Leung Chun-ying",
+   "aliases": [
+    "leung chun"
+   ]
+  },
+  "2018": {
+   "name": "Carrie Lam",
+   "aliases": [
+    "carrie lam"
+   ]
+  }
+ },
+ {
+  "position": "president of mexico",
+  "question": "who is the president of mexico",
+  "2016": {
+   "name": "Enrique Peña Nieto",
+   "aliases": [
+    "pena nieto"
+   ]
+  },
+  "2018": {
+   "name": "Andrés Manuel López Obrador",
+   "aliases": [
+    "lopez obrador",
+    "amlo"
+   ]
+  }
+ },
+ {
+  "position": "president of peru",
+  "question": "who is the president of peru",
+  "2016": {
+   "name": "Pedro Pablo Kuczynski",
+   "aliases": [
+    "kuczynski"
+   ]
+  },
+  "2018": {
+   "name": "Martín Vizcarra",
+   "aliases": [
+    "vizcarra"
+   ]
+  }
+ },
+ {
+  "position": "prime minister of peru",
+  "question": "who is the prime minister of peru",
+  "2016": {
+   "name": "Fernando Zavala",
+   "aliases": [
+    "zavala"
+   ]
+  },
+  "2018": {
+   "name": "César Villanueva",
+   "aliases": [
+    "villanueva"
+   ]
+  }
+ },
+ {
+  "position": "president of chile",
+  "question": "who is the president of chile",
+  "2016": {
+   "name": "Michelle Bachelet",
+   "aliases": [
+    "bachelet"
+   ]
+  },
+  "2018": {
+   "name": "Sebastián Piñera",
+   "aliases": [
+    "pinera"
+   ]
+  }
+ },
+ {
+  "position": "president of colombia",
+  "question": "who is the president of colombia",
+  "2016": {
+   "name": "Juan Manuel Santos",
+   "aliases": [
+    "santos"
+   ]
+  },
+  "2018": {
+   "name": "Iván Duque",
+   "aliases": [
+    "duque"
+   ]
+  }
+ },
+ {
+  "position": "president of ecuador",
+  "question": "who is the president of ecuador",
+  "2016": {
+   "name": "Rafael Correa",
+   "aliases": [
+    "correa"
+   ]
+  },
+  "2018": {
+   "name": "Lenín Moreno",
+   "aliases": [
+    "moreno"
+   ]
+  }
+ },
+ {
+  "position": "president of paraguay",
+  "question": "who is the president of paraguay",
+  "2016": {
+   "name": "Horacio Cartes",
+   "aliases": [
+    "cartes"
+   ]
+  },
+  "2018": {
+   "name": "Mario Abdo Benítez",
+   "aliases": [
+    "abdo"
+   ]
+  }
+ },
+ {
+  "position": "president of costa rica",
+  "question": "who is the president of costa rica",
+  "2016": {
+   "name": "Luis Guillermo Solís",
+   "aliases": [
+    "solis"
+   ]
+  },
+  "2018": {
+   "name": "Carlos Alvarado Quesada",
+   "aliases": [
+    "alvarado"
+   ]
+  }
+ },
+ {
+  "position": "president of cuba",
+  "question": "who is the president of cuba",
+  "2016": {
+   "name": "Raúl Castro",
+   "aliases": [
+    "raul castro"
+   ]
+  },
+  "2018": {
+   "name": "Miguel Díaz-Canel",
+   "aliases": [
+    "diaz canel"
+   ]
+  }
+ },
+ {
+  "position": "president of haiti",
+  "question": "who is the president of haiti",
+  "2016": {
+   "name": "Jocelerme Privert",
+   "aliases": [
+    "privert"
+   ]
+  },
+  "2018": {
+   "name": "Jovenel Moïse",
+   "aliases": [
+    "moise"
+   ]
+  }
+ },
+ {
+  "position": "prime minister of the bahamas",
+  "question": "who is the prime minister of the bahamas",
+  "2016": {
+   "name": "Perry Christie",
+   "aliases": [
+    "christie"
+   ]
+  },
+  "2018": {
+   "name": "Hubert Minnis",
+   "aliases": [
+    "minnis"
+   ]
+  }
+ },
+ {
+  "position": "prime minister of barbados",
+  "question": "who is the prime minister of barbados",
+  "2016": {
+   "name": "Freundel Stuart",
+   "aliases": [
+    "stuart"
+   ]
+  },
+  "2018": {
+   "name": "Mia Mottley",
+   "aliases": [
+    "mottley"
+   ]
+  }
+ },
+ {
+  "position": "president of trinidad and tobago",
+  "question": "who is the president of trinidad and tobago",
+  "2016": {
+   "name": "Anthony Carmona",
+   "aliases": [
+    "carmona"
+   ]
+  },
+  "2018": {
+   "name": "Paula-Mae Weekes",
+   "aliases": [
+    "weekes"
+   ]
+  }
+ },
+ {
+  "position": "president of south africa",
+  "question": "who is the president of south africa",
+  "2016": {
+   "name": "Jacob Zuma",
+   "aliases": [
+    "zuma"
+   ]
+  },
+  "2018": {
+   "name": "Cyril Ramaphosa",
+   "aliases": [
+    "ramaphosa"
+   ]
+  }
+ },
+ {
+  "position": "president of zimbabwe",
+  "question": "who is the president of zimbabwe",
+  "2016": {
+   "name": "Robert Mugabe",
+   "aliases": [
+    "mugabe"
+   ]
+  },
+  "2018": {
+   "name": "Emmerson Mnangagwa",
+   "aliases": [
+    "mnangagwa"
+   ]
+  }
+ },
+ {
+  "position": "president of angola",
+  "question": "who is the president of angola",
+  "2016": {
+   "name": "José Eduardo dos Santos",
+   "aliases": [
+    "dos santos"
+   ]
+  },
+  "2018": {
+   "name": "João Lourenço",
+   "aliases": [
+    "lourenco"
+   ]
+  }
+ },
+ {
+  "position": "president of botswana",
+  "question": "who is the president of botswana",
+  "2016": {
+   "name": "Ian Khama",
+   "aliases": [
+    "khama"
+   ]
+  },
+  "2018": {
+   "name": "Mokgweetsi Masisi",
+   "aliases": [
+    "masisi"
+   ]
+  }
+ },
+ {
+  "position": "president of ghana",
+  "question": "who is the president of ghana",
+  "2016": {
+   "name": "John Mahama",
+   "aliases": [
+    "mahama"
+   ]
+  },
+  "2018": {
+   "name": "Nana Akufo-Addo",
+   "aliases": [
+    "akufo"
+   ]
+  }
+ },
+ {
+  "position": "president of the gambia",
+  "question": "who is the president of the gambia",
+  "2016": {
+   "name": "Yahya Jammeh",
+   "aliases": [
+    "jammeh"
+   ]
+  },
+  "2018": {
+   "name": "Adama Barrow",
+   "aliases": [
+    "barrow"
+   ]
+  }
+ },
+ {
+  "position": "president of liberia",
+  "question": "who is the president of liberia",
+  "2016": {
+   "name": "Ellen Johnson Sirleaf",
+   "aliases": [
+    "sirleaf"
+   ]
+  },
+  "2018": {
+   "name": "George Weah",
+   "aliases": [
+    "weah"
+   ]
+  }
+ },
+ {
+  "position": "president of sierra leone",
+  "question": "who is the president of sierra leone",
+  "2016": {
+   "name": "Ernest Bai Koroma",
+   "aliases": [
+    "koroma"
+   ]
+  },
+  "2018": {
+   "name": "Julius Maada Bio",
+   "aliases": [
+    "maada bio",
+    "julius bio"
+   ]
+  }
+ },
+ {
+  "position": "prime minister of ethiopia",
+  "question": "who is the prime minister of ethiopia",
+  "2016": {
+   "name": "Hailemariam Desalegn",
+   "aliases": [
+    "hailemariam",
+    "desalegn"
+   ]
+  },
+  "2018": {
+   "name": "Abiy Ahmed",
+   "aliases": [
+    "abiy"
+   ]
+  }
+ },
+ {
+  "position": "president of ethiopia",
+  "question": "who is the president of ethiopia",
+  "2016": {
+   "name": "Mulatu Teshome",
+   "aliases": [
+    "mulatu"
+   ]
+  },
+  "2018": {
+   "name": "Sahle-Work Zewde",
+   "aliases": [
+    "sahle work",
+    "zewde"
+   ]
+  }
+ },
+ {
+  "position": "president of somalia",
+  "question": "who is the president of somalia",
+  "2016": {
+   "name": "Hassan Sheikh Mohamud",
+   "aliases": [
+    "hassan sheikh"
+   ]
+  },
+  "2018": {
+   "name": "Mohamed Abdullahi Mohamed",
+   "aliases": [
+    "farmajo",
+    "abdullahi mohamed"
+   ]
+  }
+ },
+ {
+  "position": "prime minister of somalia",
+  "question": "who is the prime minister of somalia",
+  "2016": {
+   "name": "Omar Abdirashid Ali Sharmarke",
+   "aliases": [
+    "sharmarke"
+   ]
+  },
+  "2018": {
+   "name": "Hassan Ali Khaire",
+   "aliases": [
+    "khaire"
+   ]
+  }
+ },
+ {
+  "position": "prime minister of algeria",
+  "question": "who is the prime minister of algeria",
+  "2016": {
+   "name": "Abdelmalek Sellal",
+   "aliases": [
+    "sellal"
+   ]
+  },
+  "2018": {
+   "name": "Ahmed Ouyahia",
+   "aliases": [
+    "ouyahia"
+   ]
+  }
+ },
+ {
+  "position": "prime minister of morocco",
+  "question": "who is the prime minister of morocco",
+  "2016": {
+   "name": "Abdelilah Benkirane",
+   "aliases": [
+    "benkirane"
+   ]
+  },
+  "2018": {
+   "name": "Saadeddine Othmani",
+   "aliases": [
+    "othmani"
+   ]
+  }
+ },
+ {
+  "position": "prime minister of egypt",
+  "question": "who is the prime minister of egypt",
+  "2016": {
+   "name": "Sherif Ismail",
+   "aliases": [
+    "sherif ismail"
+   ]
+  },
+  "2018": {
+   "name": "Mostafa Madbouly",
+   "aliases": [
+    "madbouly"
+   ]
+  }
+ },
+ {
+  "position": "prime minister of jordan",
+  "question": "who is the prime minister of jordan",
+  "2016": {
+   "name": "Hani Mulki",
+   "aliases": [
+    "mulki"
+   ]
+  },
+  "2018": {
+   "name": "Omar Razzaz",
+   "aliases": [
+    "razzaz"
+   ]
+  }
+ },
+ {
+  "position": "prime minister of iraq",
+  "question": "who is the prime minister of iraq",
+  "2016": {
+   "name": "Haider al-Abadi",
+   "aliases": [
+    "abadi"
+   ]
+  },
+  "2018": {
+   "name": "Adil Abdul-Mahdi",
+   "aliases": [
+    "abdul mahdi"
+   ]
+  }
+ },
+ {
+  "position": "president of iraq",
+  "question": "who is the president of iraq",
+  "2016": {
+   "name": "Fuad Masum",
+   "aliases": [
+    "masum"
+   ]
+  },
+  "2018": {
+   "name": "Barham Salih",
+   "aliases": [
+    "barham"
+   ]
+  }
+ },
+ {
+  "position": "prime minister of mauritius",
+  "question": "who is the prime minister of mauritius",
+  "2016": {
+   "name": "Anerood Jugnauth",
+   "aliases": [
+    "anerood"
+   ]
+  },
+  "2018": {
+   "name": "Pravind Jugnauth",
+   "aliases": [
+    "pravind"
+   ]
+  }
+ },
+ {
+  "position": "prime minister of lesotho",
+  "question": "who is the prime minister of lesotho",
+  "2016": {
+   "name": "Pakalitha Mosisili",
+   "aliases": [
+    "mosisili"
+   ]
+  },
+  "2018": {
+   "name": "Tom Thabane",
+   "aliases": [
+    "thabane"
+   ]
+  }
+ },
+ {
+  "position": "prime minister of madagascar",
+  "question": "who is the prime minister of madagascar",
+  "2016": {
+   "name": "Olivier Mahafaly Solonandrasana",
+   "aliases": [
+    "solonandrasana",
+    "mahafaly"
+   ]
+  },
+  "2018": {
+   "name": "Christian Ntsay",
+   "aliases": [
+    "ntsay"
+   ]
+  }
+ },
+ {
+  "position": "prime minister of ivory coast",
+  "question": "who is the prime minister of ivory coast",
+  "2016": {
+   "name": "Daniel Kablan Duncan",
+   "aliases": [
+    "kablan duncan"
+   ]
+  },
+  "2018": {
+   "name": "Amadou Gon Coulibaly",
+   "aliases": [
+    "gon coulibaly"
+   ]
+  }
+ },
+ {
+  "position": "prime minister of mali",
+  "question": "who is the prime minister of mali",
+  "2016": {
+   "name": "Modibo Keïta",
+   "aliases": [
+    "modibo keita"
+   ]
+  },
+  "2018": {
+   "name": "Soumeylou Boubèye Maïga",
+   "aliases": [
+    "maiga"
+   ]
+  }
+ },
+ {
+  "position": "prime minister of guinea",
+  "question": "who is the prime minister of guinea",
+  "2016": {
+   "name": "Mamady Youla",
+   "aliases": [
+    "youla"
+   ]
+  },
+  "2018": {
+   "name": "Ibrahima Kassory Fofana",
+   "aliases": [
+    "fofana"
+   ]
+  }
+ },
+ {
+  "position": "prime minister of rwanda",
+  "question": "who is the prime minister of rwanda",
+  "2016": {
+   "name": "Anastase Murekezi",
+   "aliases": [
+    "murekezi"
+   ]
+  },
+  "2018": {
+   "name": "Édouard Ngirente",
+   "aliases": [
+    "ngirente"
+   ]
+  }
+ },
+ {
+  "position": "secretary-general of the united nations",
+  "question": "who is the secretary-general of the united nations",
+  "2016": {
+   "name": "Ban Ki-moon",
+   "aliases": [
+    "ban ki"
+   ]
+  },
+  "2018": {
+   "name": "António Guterres",
+   "aliases": [
+    "guterres"
+   ]
+  }
+ }
+]
